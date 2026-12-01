@@ -176,7 +176,7 @@ jobs:
       # cypress-io/github-action with install: false since we handle it above
       # Use cypress-split plugin for test sharding across parallel CI machines
       - name: Run component tests
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@v7
         with:
           working-directory: ./front
           component: true
@@ -675,7 +675,7 @@ jobs:
       #   - E2E test: asserts HttpOnly prevents document.cookie access (XSS protection)
       #   - Backend test: asserts Set-Cookie includes Secure in production mode (MITM protection)
       - name: Run E2E tests
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@v7
         with:
           working-directory: ./front
           browser: ${{ matrix.browser }}
