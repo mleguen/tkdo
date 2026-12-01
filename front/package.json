@@ -67,7 +67,7 @@
     "@types/jasmine": "~5.1.0",
     "@typescript-eslint/eslint-plugin": "^8.72.1",
     "@typescript-eslint/parser": "^8.49.0",
-    "cypress": "^15.21.1",
+    "cypress": "^15.21.2",
     "cypress-split": "^1.25.0",
     "eslint": "^9.39.2",
     "jasmine-core": "~5.13.0",
